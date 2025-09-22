@@ -14,7 +14,16 @@ void main() {
          crossAxisAlignment: CrossAxisAlignment.start,
         // mainAxisAlignment: MainAxisAlignment.spaceBetween,
         children: [
-          Image.network(url, width: double.infinity, height: 200, fit: BoxFit.cover),
+          Image.network(url, width: double.infinity, height: 250, fit: BoxFit.cover),
+          Row(
+            mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Icon(Icons.share, color: Colors.amber, size: 50),
+              Icon(Icons.navigation, color: Colors.amber, size: 20),
+              Icon(Icons.favorite, color: Colors.amber, size: 30),
+            ],
+          ),
           Text('My Beautiful car is better', style: TextStyle(fontSize: 25),),
           Text('Lorem ipsum dolor sit amet Lorem ipsum dolor sit amet Lorem ipsum dolor sit amet Lorem ipsum dolor sit amet Lorem ipsum dolor sit amet ', style: TextStyle(fontSize: 14),),
         ],
